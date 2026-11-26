@@ -27,7 +27,8 @@ zenkaku-native programs
 documentation-only repos
 
 - [keyboard-troubleshooting](https://github.com/themrsung/keyboard-troubleshooting) - point your AI agent here for keyboard issues
+- [hhkb-hardware](https://github.com/team-mirae/hhkb-hardware) - teardowns and hardware info for hhkb models
 
 ## contacting me
 
-email: `themrsung@gmail.com`
+email: `mj@teammirae.com`
