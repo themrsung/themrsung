@@ -6,8 +6,24 @@ i am *crazy* about keyboards！！！
 
 i own an inhumane amount of keyboards. i design crazy IMEs. check these out!
 
-- [bada | universal](https://github.com/team-mirae/bada) - the universal input method (for JIS keyboards)
-- [ikarosu | HHKB-firmware](https://github.com/team-mirae/ikarosu) - firmware for the HHKB HYBRID Type-S JIS
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/team-mirae/bada"><img src="assets/bada-icon.svg" width="96" alt="bada"></a>
+      <h3><a href="https://github.com/team-mirae/bada">바다 · bada</a></h3>
+      <b>universal</b><br>
+      the universal input method (for JIS keyboards)
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/team-mirae/ikarosu"><img src="assets/ikarosu-icon.svg" width="96" alt="ikarosu"></a>
+      <h3><a href="https://github.com/team-mirae/ikarosu">イカロス · ikarosu</a></h3>
+      <b>HHKB firmware</b><br>
+      firmware for the HHKB HYBRID Type-S JIS
+    </td>
+  </tr>
+</table>
+
+bada works best with an ikarosu-flashed HHKB: ikarosu passes the language keys straight to bada.
 
 *deprecated*
 
