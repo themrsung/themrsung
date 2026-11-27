@@ -6,14 +6,15 @@ i am *crazy* about keyboards！！！
 
 i own an inhumane amount of keyboards. i design crazy IMEs. check these out!
 
-- [bada | universal](https://github.com/team-mirae/bada) - the universal input method (for JIS keybaords)
-- [JIS Korean | ABC/가](https://github.com/team-mirae/jis-korean) - Extension of Korean 2-set (KTS)
-- [JIS Moonshot | ABC/가/かな](https://github.com/team-mirae/jis-moonshot) - JIS-only trilingual IME
-- [uim-mobile | ABC/가/かな](https://github.com/team-mirae/uim-mobile) - mobile madness
+- [bada | universal](https://github.com/team-mirae/bada) - the universal input method (for JIS keyboards)
+- [ikarosu | HHKB-firmware](https://github.com/team-mirae/ikarosu) - firmware for the HHKB HYBRID Typr-S JIS
 
 *deprecated*
 
 - [bada ime | universal](https://github.com/team-mirae/bada-ime) - macOS IME for any language
+- [JIS Korean | ABC/가](https://github.com/team-mirae/jis-korean) - Extension of Korean 2-set (KTS)
+- [JIS Moonshot | ABC/가/かな](https://github.com/team-mirae/jis-moonshot) - JIS-only trilingual IME
+- [uim-mobile | ABC/가/かな](https://github.com/team-mirae/uim-mobile) - mobile madness
 
 ## ゼンかく
 
