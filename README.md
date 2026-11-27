@@ -7,7 +7,7 @@ i am *crazy* about keyboards！！！
 i own an inhumane amount of keyboards. i design crazy IMEs. check these out!
 
 - [bada | universal](https://github.com/team-mirae/bada) - the universal input method (for JIS keyboards)
-- [ikarosu | HHKB-firmware](https://github.com/team-mirae/ikarosu) - firmware for the HHKB HYBRID Typr-S JIS
+- [ikarosu | HHKB-firmware](https://github.com/team-mirae/ikarosu) - firmware for the HHKB HYBRID Type-S JIS
 
 *deprecated*
 
