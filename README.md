@@ -8,17 +8,23 @@ i own an inhumane amount of keyboards. i design crazy IMEs. check these out!
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/team-mirae/bada"><img src="assets/bada-icon.svg" width="96" alt="bada"></a>
       <h3><a href="https://github.com/team-mirae/bada">바다 · bada</a></h3>
       <b>universal</b><br>
       the universal input method (for JIS keyboards)
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/team-mirae/ikarosu"><img src="assets/ikarosu-icon.svg" width="96" alt="ikarosu"></a>
       <h3><a href="https://github.com/team-mirae/ikarosu">イカロス · ikarosu</a></h3>
       <b>HHKB firmware</b><br>
       firmware for the HHKB HYBRID Type-S JIS
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/team-mirae/ikarosu-studio"><img src="assets/ikarosu-studio-icon.svg" width="96" alt="ikarosu-studio"></a>
+      <h3><a href="https://github.com/team-mirae/ikarosu-studio">イカロスStudio · ikarosu-studio</a></h3>
+      <b>HHKB Studio firmware</b><br>
+      firmware for the HHKB Studio JIS (in research)
     </td>
   </tr>
 </table>
