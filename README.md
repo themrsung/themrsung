@@ -91,4 +91,5 @@ documentation-only repos
 
 ## contacting me
 
-email: `mj@teammirae.com`
+- `1000@sennai.dev` (personal)
+- `mj@teammirae.com` (business)
