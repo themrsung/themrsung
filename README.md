@@ -9,8 +9,8 @@ i own an inhumane amount of keyboards. i design crazy IMEs. i flash my own firmw
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://subspace.tokyo"><img src="assets/subspace-icon.svg" width="96" alt="subspace"></a>
-      <h3><a href="https://subspace.tokyo">subspace</a></h3>
+      <a href="https://github.com/team-mirae/subspace"><img src="assets/subspace-icon.svg" width="96" alt="subspace"></a>
+      <h3><a href="https://github.com/team-mirae/subspace">subspace</a></h3>
       <b>mesh VPN</b><br>
       a post-quantum mesh VPN you run yourself
     </td>
